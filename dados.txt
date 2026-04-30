@@ -1,11 +1,11 @@
 Dados do aluno
 
--Primeiro Nome:
--Profissão:
--Cidade:
--O que faz nas horas vaga:
--Feedback sobre o curso Qualidade de Software:
--Feedback sobre a plataforma de estudo da EBAC:
+-Primeiro Nome: Maria Rita
+-Profissão: Estudante
+-Cidade: Extrema
+-O que faz nas horas vaga: Leio livros
+-Feedback sobre o curso Qualidade de Software: Creio que o curso em si seja muito bom, apesar de não ter gostado muito da área de QA.
+-Feedback sobre a plataforma de estudo da EBAC: A plataforma é boa, MAS sinto que deveriam adicionar uma opção de tela escura.
 
 Obrigado!!!
 
